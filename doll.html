@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en-US">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>doll</title>
+    <link href="styles/music.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css?family=Open+Sans" rel="stylesheet" />
+    <style>
+        .doll-album {
+            flex: 0 0 min(90vw, 1100px);
+            width: min(90vw, 1100px);
+        }
+
+        .doll-album img {
+            width: 100%;
+            max-width: none;
+        }
+
+        .doll-player {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 0 12px;
+            margin-bottom: 12px;
+        }
+
+        .doll-players button {
+            padding: 8px 12px;
+        }
+
+        @media (max-width: 900px) {
+            .mobile-camera {
+                transform: none;
+                width: auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div id="drag-capture"></div>
+    <div class="mobile-camera">
+        <div class="albums-scroll">
+            <div class="album doll-album">
+                <div class="doll-player">
+                    <button onclick="toggleAudio('audio1', this)">人形</button><input type="text" id="time1" aria-label="Doll playback time" />
+                </div>
+                <audio id="audio1" src="audio/dollsingle.mp3"></audio>
+                <img src="images/doll.webp" alt="Doll cover" />
+            </div>
+        </div>
+    </div>
+    <script src="scripts/player.js"></script>
+</body>
+
+</html>
