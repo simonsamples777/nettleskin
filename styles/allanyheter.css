@@ -89,6 +89,19 @@ body.news-page {
     align-items: start;
 }
 
+.publication-footer {
+    margin-top: 2rem;
+    padding-top: 1rem;
+    border-top: 3px double var(--rule);
+    color: var(--muted-ink);
+    text-align: center;
+}
+
+.publication-footer p {
+    margin: 0.25rem 0;
+    font: 0.75rem/1.5 Arial, sans-serif;
+}
+
 .news-list article {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
