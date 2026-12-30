@@ -252,7 +252,7 @@ body.news-page {
 
 @media (min-width: 641px) {
     .news-list article {
-        display: block;
+        display: flow-root;
     }
 
     .article-image--mobile {
