@@ -239,12 +239,7 @@ body.news-page {
 
 @media (min-width: 641px) {
     .news-list article {
-        grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
-        gap: 1rem 2rem;
-    }
-
-    .article-heading {
-        grid-column: 1 / -1;
+        display: block;
     }
 
     .article-image--mobile {
@@ -253,17 +248,9 @@ body.news-page {
 
     .article-image--desktop {
         display: block;
-        float: none;
-        width: 100%;
-        max-width: 100%;
-        margin: 0;
-        grid-column: 1;
-        grid-row: 2;
-        align-self: start;
-    }
-
-    .news-list article > .article-copy {
-        grid-column: 2;
-        grid-row: 2;
+        float: left;
+        width: clamp(120px, 38%, 220px);
+        max-width: 38%;
+        margin: 0.25rem 1rem 0.5rem 0;
     }
 }
