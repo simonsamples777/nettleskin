@@ -30,7 +30,8 @@ function toggleAudio(audioId, btn) {
 const audios = [
   { id: "audio1", inputId: "time1" },
   { id: "audio2", inputId: "time2" },
-  { id: "audio3", inputId: "time3" }
+  { id: "audio3", inputId: "time3" },
+  { id: "audio4", inputId: "time4" }
 ];
 
 audios.forEach(({ id, inputId }) => {
